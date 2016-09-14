@@ -1,2 +1,2 @@
 rule1:  
-cpplint --filter=-whitespace,-runtime/int,-runtime/references,-legal/copyright,-build/include_subdir,-build/include_order --linelength=125 --output=vs7
+cpplint --filter=-whitespace/indent,-whitespace/end_of_line,-whitespace/tab,-whitespace/braces,-runtime/int,-runtime/references,-legal/copyright,-build/include_subdir,-build/include,-build/include_order --linelength=125 --output=vs7
